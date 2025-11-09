@@ -7,8 +7,8 @@ import { ThemeProvider } from "@/components/theme-provider"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "REALEX Practice Test",
-  description: "Real Estate Broker Licensure Examination Practice Test",
+  title: "Allianz Practice Test",
+  description: "Allianz Trad and Var Mock Test",
     generator: 'v0.dev'
 }
 
