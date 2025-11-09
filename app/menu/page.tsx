@@ -24,8 +24,8 @@ export default function MenuPage() {
       <div className="w-full max-w-3xl">
         <div className="text-center mb-8">
           <GraduationCapIcon className="h-16 w-16 mx-auto text-blue-600 mb-4" />
-          <h1 className="text-3xl font-bold text-gray-800">REALEX Practice Test</h1>
-          <p className="text-gray-600 mt-2">REA Licensure Examination</p>
+          <h1 className="text-3xl font-bold text-gray-800">Allianz Practice Test</h1>
+          <p className="text-gray-600 mt-2">Allianz Trad and Var Mock Test</p>
         </div>
 
         <Card className="w-full shadow-lg border-blue-100">
@@ -64,7 +64,7 @@ export default function MenuPage() {
           </CardContent>
         </Card>
 
-        <div className="text-center mt-6 text-sm text-gray-500">© 2025 REALEX Practice Test</div>
+        <div className="text-center mt-6 text-sm text-gray-500">© 2025 Allianz Practice Test</div>
       </div>
     </div>
   )

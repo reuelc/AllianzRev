@@ -129,8 +129,10 @@ export default function Quiz({ questions, title, partId }: QuizProps) {
       setScore(0)
       setIncorrectQuestions([])
       setUserAnswers(Array(indices.length).fill(""))
-      // For debugging: show the questions being served
-      setDebugIncorrectQuestions(indices.map(idx => baseQuestions[idx]?.question || `Q${idx+1}`))
+      setShowResult(false)
+      setSelectedOption(null)
+      // Clear debug messages
+      setDebugIncorrectQuestions([])
     }
   }
 
@@ -169,6 +171,7 @@ export default function Quiz({ questions, title, partId }: QuizProps) {
     setRetakeMode(false)
     setRetakeQuestions([])
     setRetakeIndices([])
+    setDebugIncorrectQuestions([])
   }
 
   const handleExit = () => {
